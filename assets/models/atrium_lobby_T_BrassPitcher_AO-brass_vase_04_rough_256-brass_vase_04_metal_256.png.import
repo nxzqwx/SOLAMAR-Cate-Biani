@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cqio683ridfmd"
+path.s3tc="res://.godot/imported/atrium_lobby_T_BrassPitcher_AO-brass_vase_04_rough_256-brass_vase_04_metal_256.png-50637bafc88834b93b55b108761fad0c.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "5747665b4a8fb56d340adbc51dc5e52a"
+}
+
+[deps]
+
+source_file="res://assets/models/atrium_lobby_T_BrassPitcher_AO-brass_vase_04_rough_256-brass_vase_04_metal_256.png"
+dest_files=["res://.godot/imported/atrium_lobby_T_BrassPitcher_AO-brass_vase_04_rough_256-brass_vase_04_metal_256.png-50637bafc88834b93b55b108761fad0c.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=8
+roughness/src_normal="res://assets/models/atrium_lobby_brass_vase_04_nor_gl_256.png"
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0
